@@ -1,0 +1,1149 @@
+fixed gaps back,1,AC-3,2.743,368.139,48153,0.906
+fixed gaps back,1,AC-6 first,3.770,2.706,48153,0.906
+fixed gaps back,1,AC-6 last,3.908,5.166,48153,0.906
+fixed gaps back,1,AC-6 random,4.645,5.076,48153,0.906
+fixed gaps back,1,AC-3 bitset,1.027,96.756,48153,0.906
+fixed gaps back,1,AC-5 shift,2.538,0.896,48153,0.906
+fixed gaps back,1,AC-9,4.718,3.653,48153,0.906
+fixed gaps back,2,AC-3,2.777,376.711,47979,0.906
+fixed gaps back,2,AC-6 first,3.517,2.785,47979,0.906
+fixed gaps back,2,AC-6 last,3.617,4.641,47979,0.906
+fixed gaps back,2,AC-6 random,4.359,4.841,47979,0.906
+fixed gaps back,2,AC-3 bitset,0.892,95.160,47979,0.906
+fixed gaps back,2,AC-5 shift,2.378,0.871,47979,0.906
+fixed gaps back,2,AC-9,4.616,3.935,47979,0.906
+fixed gaps back,3,AC-3,2.731,376.896,47969,0.902
+fixed gaps back,3,AC-6 first,3.487,2.735,47969,0.902
+fixed gaps back,3,AC-6 last,3.462,7.403,47969,0.902
+fixed gaps back,3,AC-6 random,3.877,4.405,47969,0.902
+fixed gaps back,3,AC-3 bitset,1.001,94.632,47969,0.902
+fixed gaps back,3,AC-5 shift,2.321,0.901,47969,0.902
+fixed gaps back,3,AC-9,4.776,3.730,47969,0.902
+fixed gaps front,1,AC-3,2.758,377.178,48153,0.906
+fixed gaps front,1,AC-6 first,3.603,4.052,48153,0.906
+fixed gaps front,1,AC-6 last,3.541,1.610,48153,0.906
+fixed gaps front,1,AC-6 random,4.129,4.199,48153,0.906
+fixed gaps front,1,AC-3 bitset,1.035,101.678,48153,0.906
+fixed gaps front,1,AC-5 shift,2.659,0.947,48153,0.906
+fixed gaps front,1,AC-9,5.074,2.688,48153,0.906
+fixed gaps front,2,AC-3,2.785,366.221,47979,0.906
+fixed gaps front,2,AC-6 first,3.556,4.036,47979,0.906
+fixed gaps front,2,AC-6 last,3.407,1.461,47979,0.906
+fixed gaps front,2,AC-6 random,4.199,4.500,47979,0.906
+fixed gaps front,2,AC-3 bitset,0.918,97.432,47979,0.906
+fixed gaps front,2,AC-5 shift,2.553,0.829,47979,0.906
+fixed gaps front,2,AC-9,5.369,2.182,47979,0.906
+fixed gaps front,3,AC-3,2.976,374.641,47969,0.902
+fixed gaps front,3,AC-6 first,3.308,4.406,47969,0.902
+fixed gaps front,3,AC-6 last,3.492,1.889,47969,0.902
+fixed gaps front,3,AC-6 random,4.806,4.461,47969,0.902
+fixed gaps front,3,AC-3 bitset,0.911,96.225,47969,0.902
+fixed gaps front,3,AC-5 shift,2.564,0.962,47969,0.902
+fixed gaps front,3,AC-9,4.851,2.145,47969,0.902
+fixed gaps mixed,1,AC-3,2.848,377.666,48153,0.906
+fixed gaps mixed,1,AC-6 first,3.498,3.283,48153,0.906
+fixed gaps mixed,1,AC-6 last,3.496,3.156,48153,0.906
+fixed gaps mixed,1,AC-6 random,4.482,4.702,48153,0.906
+fixed gaps mixed,1,AC-3 bitset,0.918,97.462,48153,0.906
+fixed gaps mixed,1,AC-5 shift,2.684,0.902,48153,0.906
+fixed gaps mixed,1,AC-9,5.419,3.113,48153,0.906
+fixed gaps mixed,2,AC-3,3.019,369.493,47979,0.906
+fixed gaps mixed,2,AC-6 first,3.582,3.065,47979,0.906
+fixed gaps mixed,2,AC-6 last,3.396,2.630,47979,0.906
+fixed gaps mixed,2,AC-6 random,3.983,4.536,47979,0.906
+fixed gaps mixed,2,AC-3 bitset,1.056,98.867,47979,0.906
+fixed gaps mixed,2,AC-5 shift,2.391,0.834,47979,0.906
+fixed gaps mixed,2,AC-9,4.684,2.785,47979,0.906
+fixed gaps mixed,3,AC-3,2.846,368.134,47969,0.902
+fixed gaps mixed,3,AC-6 first,3.469,3.056,47969,0.902
+fixed gaps mixed,3,AC-6 last,3.396,2.804,47969,0.902
+fixed gaps mixed,3,AC-6 random,4.020,3.928,47969,0.902
+fixed gaps mixed,3,AC-3 bitset,0.989,96.378,47969,0.902
+fixed gaps mixed,3,AC-5 shift,2.271,0.817,47969,0.902
+fixed gaps mixed,3,AC-9,5.106,3.003,47969,0.902
+fixed gaps once,1,AC-3,2.453,0.000,0,0.926
+fixed gaps once,1,AC-6 first,3.440,0.000,0,0.926
+fixed gaps once,1,AC-6 last,3.712,0.000,0,0.926
+fixed gaps once,1,AC-6 random,5.354,0.000,0,0.926
+fixed gaps once,1,AC-3 bitset,0.899,0.000,0,0.926
+fixed gaps once,1,AC-5 shift,2.620,0.000,0,0.926
+fixed gaps once,1,AC-9,5.246,0.000,0,0.926
+fixed gaps once,2,AC-3,2.859,0.000,0,0.927
+fixed gaps once,2,AC-6 first,3.805,0.000,0,0.927
+fixed gaps once,2,AC-6 last,3.892,0.000,0,0.927
+fixed gaps once,2,AC-6 random,7.425,0.000,0,0.927
+fixed gaps once,2,AC-3 bitset,1.271,0.000,0,0.927
+fixed gaps once,2,AC-5 shift,2.583,0.000,0,0.927
+fixed gaps once,2,AC-9,5.069,0.000,0,0.927
+fixed gaps once,3,AC-3,2.828,0.000,0,0.926
+fixed gaps once,3,AC-6 first,3.659,0.000,0,0.926
+fixed gaps once,3,AC-6 last,3.692,0.000,0,0.926
+fixed gaps once,3,AC-6 random,4.626,0.000,0,0.926
+fixed gaps once,3,AC-3 bitset,1.055,0.000,0,0.926
+fixed gaps once,3,AC-5 shift,2.419,0.000,0,0.926
+fixed gaps once,3,AC-9,4.829,0.000,0,0.926
+fixed gaps random,1,AC-3,2.894,375.425,48153,0.906
+fixed gaps random,1,AC-6 first,3.454,2.955,48153,0.906
+fixed gaps random,1,AC-6 last,3.788,4.304,48153,0.906
+fixed gaps random,1,AC-6 random,4.372,6.315,48153,0.906
+fixed gaps random,1,AC-3 bitset,1.041,100.519,48153,0.906
+fixed gaps random,1,AC-5 shift,2.632,1.476,48153,0.906
+fixed gaps random,1,AC-9,5.124,3.420,48153,0.906
+fixed gaps random,2,AC-3,2.674,373.104,47979,0.906
+fixed gaps random,2,AC-6 first,3.802,3.523,47979,0.906
+fixed gaps random,2,AC-6 last,3.789,3.468,47979,0.906
+fixed gaps random,2,AC-6 random,4.457,5.020,47979,0.906
+fixed gaps random,2,AC-3 bitset,0.947,104.629,47979,0.906
+fixed gaps random,2,AC-5 shift,2.787,1.627,47979,0.906
+fixed gaps random,2,AC-9,5.032,3.405,47979,0.906
+fixed gaps random,3,AC-3,2.874,385.407,47969,0.902
+fixed gaps random,3,AC-6 first,3.885,4.175,47969,0.902
+fixed gaps random,3,AC-6 last,3.893,4.213,47969,0.902
+fixed gaps random,3,AC-6 random,4.674,5.410,47969,0.902
+fixed gaps random,3,AC-3 bitset,0.971,100.277,47969,0.902
+fixed gaps random,3,AC-5 shift,2.724,1.503,47969,0.902
+fixed gaps random,3,AC-9,5.182,3.827,47969,0.902
+fixed solid back,1,AC-3,2.912,1613.269,41981,0.603
+fixed solid back,1,AC-6 first,3.717,6.151,41981,0.603
+fixed solid back,1,AC-6 last,3.788,297.115,41981,0.603
+fixed solid back,1,AC-6 random,7.332,23.760,41981,0.603
+fixed solid back,1,AC-3 bitset,1.138,488.417,41981,0.603
+fixed solid back,1,AC-5 shift,2.309,5.341,41981,0.603
+fixed solid back,1,AC-9,5.099,18.772,41981,0.603
+fixed solid back,2,AC-3,2.920,1790.375,41984,0.401
+fixed solid back,2,AC-6 first,3.394,7.528,41984,0.401
+fixed solid back,2,AC-6 last,3.299,257.064,41984,0.401
+fixed solid back,2,AC-6 random,3.959,28.336,41984,0.401
+fixed solid back,2,AC-3 bitset,1.002,558.295,41984,0.401
+fixed solid back,2,AC-5 shift,2.659,8.358,41984,0.401
+fixed solid back,2,AC-9,4.598,26.291,41984,0.401
+fixed solid back,3,AC-3,2.867,1749.572,41987,0.451
+fixed solid back,3,AC-6 first,3.526,8.291,41987,0.451
+fixed solid back,3,AC-6 last,3.389,285.887,41987,0.451
+fixed solid back,3,AC-6 random,3.869,27.230,41987,0.451
+fixed solid back,3,AC-3 bitset,0.936,522.955,41987,0.451
+fixed solid back,3,AC-5 shift,2.216,6.447,41987,0.451
+fixed solid back,3,AC-9,4.303,21.223,41987,0.451
+fixed solid front,1,AC-3,3.436,1565.210,41981,0.603
+fixed solid front,1,AC-6 first,4.059,298.346,41981,0.603
+fixed solid front,1,AC-6 last,3.936,6.051,41981,0.603
+fixed solid front,1,AC-6 random,4.262,100.539,41981,0.603
+fixed solid front,1,AC-3 bitset,1.407,477.872,41981,0.603
+fixed solid front,1,AC-5 shift,2.451,7.350,41981,0.603
+fixed solid front,1,AC-9,4.624,26.943,41981,0.603
+fixed solid front,2,AC-3,2.777,1618.748,41984,0.401
+fixed solid front,2,AC-6 first,3.684,326.805,41984,0.401
+fixed solid front,2,AC-6 last,3.611,6.670,41984,0.401
+fixed solid front,2,AC-6 random,4.265,120.046,41984,0.401
+fixed solid front,2,AC-3 bitset,1.054,478.288,41984,0.401
+fixed solid front,2,AC-5 shift,2.304,8.845,41984,0.401
+fixed solid front,2,AC-9,4.756,33.710,41984,0.401
+fixed solid front,3,AC-3,2.780,1611.924,41987,0.451
+fixed solid front,3,AC-6 first,3.602,307.729,41987,0.451
+fixed solid front,3,AC-6 last,3.410,5.410,41987,0.451
+fixed solid front,3,AC-6 random,4.619,111.151,41987,0.451
+fixed solid front,3,AC-3 bitset,1.232,452.897,41987,0.451
+fixed solid front,3,AC-5 shift,2.301,8.447,41987,0.451
+fixed solid front,3,AC-9,4.549,32.798,41987,0.451
+fixed solid mixed,1,AC-3,2.856,1362.367,41981,0.603
+fixed solid mixed,1,AC-6 first,4.000,148.438,41981,0.603
+fixed solid mixed,1,AC-6 last,3.932,84.809,41981,0.603
+fixed solid mixed,1,AC-6 random,4.093,62.184,41981,0.603
+fixed solid mixed,1,AC-3 bitset,0.955,422.936,41981,0.603
+fixed solid mixed,1,AC-5 shift,2.319,6.489,41981,0.603
+fixed solid mixed,1,AC-9,4.423,23.806,41981,0.603
+fixed solid mixed,2,AC-3,2.666,1549.876,41984,0.401
+fixed solid mixed,2,AC-6 first,3.740,210.948,41984,0.401
+fixed solid mixed,2,AC-6 last,3.350,79.387,41984,0.401
+fixed solid mixed,2,AC-6 random,3.865,85.163,41984,0.401
+fixed solid mixed,2,AC-3 bitset,0.931,463.424,41984,0.401
+fixed solid mixed,2,AC-5 shift,2.519,9.318,41984,0.401
+fixed solid mixed,2,AC-9,4.869,33.493,41984,0.401
+fixed solid mixed,3,AC-3,2.713,1472.408,41987,0.451
+fixed solid mixed,3,AC-6 first,3.389,190.674,41987,0.451
+fixed solid mixed,3,AC-6 last,3.641,92.783,41987,0.451
+fixed solid mixed,3,AC-6 random,4.794,75.422,41987,0.451
+fixed solid mixed,3,AC-3 bitset,1.002,439.577,41987,0.451
+fixed solid mixed,3,AC-5 shift,2.277,7.549,41987,0.451
+fixed solid mixed,3,AC-9,4.313,27.381,41987,0.451
+fixed solid random,1,AC-3,2.874,332.559,41981,0.603
+fixed solid random,1,AC-6 first,3.950,11.005,41981,0.603
+fixed solid random,1,AC-6 last,3.816,9.808,41981,0.603
+fixed solid random,1,AC-6 random,4.917,23.912,41981,0.603
+fixed solid random,1,AC-3 bitset,1.010,93.915,41981,0.603
+fixed solid random,1,AC-5 shift,2.311,5.345,41981,0.603
+fixed solid random,1,AC-9,4.585,16.628,41981,0.603
+fixed solid random,2,AC-3,2.654,353.582,41984,0.401
+fixed solid random,2,AC-6 first,3.535,10.518,41984,0.401
+fixed solid random,2,AC-6 last,3.622,9.124,41984,0.401
+fixed solid random,2,AC-6 random,4.029,23.030,41984,0.401
+fixed solid random,2,AC-3 bitset,1.270,90.030,41984,0.401
+fixed solid random,2,AC-5 shift,2.337,7.096,41984,0.401
+fixed solid random,2,AC-9,4.949,25.518,41984,0.401
+fixed solid random,3,AC-3,2.461,353.182,41987,0.451
+fixed solid random,3,AC-6 first,3.610,10.821,41987,0.451
+fixed solid random,3,AC-6 last,3.794,10.090,41987,0.451
+fixed solid random,3,AC-6 random,4.425,26.051,41987,0.451
+fixed solid random,3,AC-3 bitset,0.869,93.433,41987,0.451
+fixed solid random,3,AC-5 shift,2.291,6.781,41987,0.451
+fixed solid random,3,AC-9,4.864,23.103,41987,0.451
+graph hour 120 gaps back,1,AC-3,2.144,568.931,47959,0.816
+graph hour 120 gaps back,1,AC-6 first,3.517,3.152,47959,0.816
+graph hour 120 gaps back,1,AC-6 last,3.398,5.743,47959,0.816
+graph hour 120 gaps back,1,AC-6 random,4.041,5.375,47959,0.816
+graph hour 120 gaps back,1,AC-9,4.447,3.346,47959,0.816
+graph hour 120 gaps back,2,AC-3,2.186,599.593,47992,0.818
+graph hour 120 gaps back,2,AC-6 first,3.815,4.227,47992,0.818
+graph hour 120 gaps back,2,AC-6 last,3.490,6.717,47992,0.818
+graph hour 120 gaps back,2,AC-6 random,4.296,8.284,47992,0.818
+graph hour 120 gaps back,2,AC-9,4.535,4.793,47992,0.818
+graph hour 120 gaps back,3,AC-3,2.145,540.133,48025,0.815
+graph hour 120 gaps back,3,AC-6 first,3.593,3.094,48025,0.815
+graph hour 120 gaps back,3,AC-6 last,3.307,6.053,48025,0.815
+graph hour 120 gaps back,3,AC-6 random,4.266,6.248,48025,0.815
+graph hour 120 gaps back,3,AC-9,4.676,4.423,48025,0.815
+graph hour 120 gaps front,1,AC-3,2.217,593.470,47959,0.816
+graph hour 120 gaps front,1,AC-6 first,3.375,5.886,47959,0.816
+graph hour 120 gaps front,1,AC-6 last,3.351,2.076,47959,0.816
+graph hour 120 gaps front,1,AC-6 random,4.134,6.293,47959,0.816
+graph hour 120 gaps front,1,AC-9,4.379,2.262,47959,0.816
+graph hour 120 gaps front,2,AC-3,2.034,619.907,47992,0.818
+graph hour 120 gaps front,2,AC-6 first,3.537,6.312,47992,0.818
+graph hour 120 gaps front,2,AC-6 last,3.346,2.195,47992,0.818
+graph hour 120 gaps front,2,AC-6 random,4.203,6.802,47992,0.818
+graph hour 120 gaps front,2,AC-9,4.271,2.920,47992,0.818
+graph hour 120 gaps front,3,AC-3,2.110,555.434,48025,0.815
+graph hour 120 gaps front,3,AC-6 first,3.404,5.274,48025,0.815
+graph hour 120 gaps front,3,AC-6 last,3.322,1.777,48025,0.815
+graph hour 120 gaps front,3,AC-6 random,4.154,6.034,48025,0.815
+graph hour 120 gaps front,3,AC-9,4.470,2.274,48025,0.815
+graph hour 120 gaps mixed,1,AC-3,2.212,578.525,47959,0.816
+graph hour 120 gaps mixed,1,AC-6 first,3.651,4.241,47959,0.816
+graph hour 120 gaps mixed,1,AC-6 last,3.373,3.604,47959,0.816
+graph hour 120 gaps mixed,1,AC-6 random,4.046,5.925,47959,0.816
+graph hour 120 gaps mixed,1,AC-9,4.426,2.529,47959,0.816
+graph hour 120 gaps mixed,2,AC-3,2.108,619.680,47992,0.818
+graph hour 120 gaps mixed,2,AC-6 first,3.716,5.332,47992,0.818
+graph hour 120 gaps mixed,2,AC-6 last,3.453,4.250,47992,0.818
+graph hour 120 gaps mixed,2,AC-6 random,4.179,6.406,47992,0.818
+graph hour 120 gaps mixed,2,AC-9,3.997,2.531,47992,0.818
+graph hour 120 gaps mixed,3,AC-3,2.045,549.113,48025,0.815
+graph hour 120 gaps mixed,3,AC-6 first,3.706,4.284,48025,0.815
+graph hour 120 gaps mixed,3,AC-6 last,3.315,3.543,48025,0.815
+graph hour 120 gaps mixed,3,AC-6 random,4.316,5.572,48025,0.815
+graph hour 120 gaps mixed,3,AC-9,4.576,3.055,48025,0.815
+graph hour 120 gaps random,1,AC-3,2.127,652.975,47959,0.816
+graph hour 120 gaps random,1,AC-6 first,3.857,7.793,47959,0.816
+graph hour 120 gaps random,1,AC-6 last,3.337,4.958,47959,0.816
+graph hour 120 gaps random,1,AC-6 random,4.142,7.360,47959,0.816
+graph hour 120 gaps random,1,AC-9,4.259,3.211,47959,0.816
+graph hour 120 gaps random,2,AC-3,2.020,674.233,47992,0.818
+graph hour 120 gaps random,2,AC-6 first,3.606,5.186,47992,0.818
+graph hour 120 gaps random,2,AC-6 last,3.382,5.022,47992,0.818
+graph hour 120 gaps random,2,AC-6 random,4.192,11.056,47992,0.818
+graph hour 120 gaps random,2,AC-9,4.315,4.015,47992,0.818
+graph hour 120 gaps random,3,AC-3,2.084,579.460,48025,0.815
+graph hour 120 gaps random,3,AC-6 first,3.799,6.885,48025,0.815
+graph hour 120 gaps random,3,AC-6 last,3.441,4.991,48025,0.815
+graph hour 120 gaps random,3,AC-6 random,4.061,9.013,48025,0.815
+graph hour 120 gaps random,3,AC-9,4.560,3.472,48025,0.815
+graph hour 120 solid back,1,AC-3,2.178,1063.217,41987,0.471
+graph hour 120 solid back,1,AC-6 first,3.797,11.200,41987,0.471
+graph hour 120 solid back,1,AC-6 last,3.453,110.420,41987,0.471
+graph hour 120 solid back,1,AC-6 random,4.216,27.574,41987,0.471
+graph hour 120 solid back,1,AC-9,4.490,23.674,41987,0.471
+graph hour 120 solid back,2,AC-3,2.003,1105.416,41983,0.013
+graph hour 120 solid back,2,AC-6 first,3.644,21.798,41983,0.013
+graph hour 120 solid back,2,AC-6 last,3.320,119.711,41983,0.013
+graph hour 120 solid back,2,AC-6 random,4.121,46.370,41983,0.013
+graph hour 120 solid back,2,AC-9,4.326,40.438,41983,0.013
+graph hour 120 solid back,3,AC-3,2.113,1077.324,41988,0.402
+graph hour 120 solid back,3,AC-6 first,3.688,13.545,41988,0.402
+graph hour 120 solid back,3,AC-6 last,3.481,111.247,41988,0.402
+graph hour 120 solid back,3,AC-6 random,4.364,35.301,41988,0.402
+graph hour 120 solid back,3,AC-9,4.437,29.488,41988,0.402
+graph hour 120 solid front,1,AC-3,2.192,1041.376,41987,0.471
+graph hour 120 solid front,1,AC-6 first,3.887,106.386,41987,0.471
+graph hour 120 solid front,1,AC-6 last,3.478,10.945,41987,0.471
+graph hour 120 solid front,1,AC-6 random,4.187,63.530,41987,0.471
+graph hour 120 solid front,1,AC-9,4.468,26.546,41987,0.471
+graph hour 120 solid front,2,AC-3,1.959,1185.112,41983,0.013
+graph hour 120 solid front,2,AC-6 first,3.535,127.762,41983,0.013
+graph hour 120 solid front,2,AC-6 last,3.423,15.802,41983,0.013
+graph hour 120 solid front,2,AC-6 random,4.209,90.052,41983,0.013
+graph hour 120 solid front,2,AC-9,4.363,44.741,41983,0.013
+graph hour 120 solid front,3,AC-3,2.065,1124.853,41988,0.402
+graph hour 120 solid front,3,AC-6 first,3.684,122.586,41988,0.402
+graph hour 120 solid front,3,AC-6 last,3.507,12.816,41988,0.402
+graph hour 120 solid front,3,AC-6 random,4.177,73.634,41988,0.402
+graph hour 120 solid front,3,AC-9,4.401,30.403,41988,0.402
+graph hour 120 solid mixed,1,AC-3,2.094,1063.782,41987,0.471
+graph hour 120 solid mixed,1,AC-6 first,3.637,54.228,41987,0.471
+graph hour 120 solid mixed,1,AC-6 last,3.414,59.914,41987,0.471
+graph hour 120 solid mixed,1,AC-6 random,4.291,49.730,41987,0.471
+graph hour 120 solid mixed,1,AC-9,4.466,28.659,41987,0.471
+graph hour 120 solid mixed,2,AC-3,2.059,1163.384,41983,0.013
+graph hour 120 solid mixed,2,AC-6 first,3.634,74.517,41983,0.013
+graph hour 120 solid mixed,2,AC-6 last,3.352,69.270,41983,0.013
+graph hour 120 solid mixed,2,AC-6 random,4.268,72.354,41983,0.013
+graph hour 120 solid mixed,2,AC-9,4.466,48.266,41983,0.013
+graph hour 120 solid mixed,3,AC-3,2.110,1079.057,41988,0.402
+graph hour 120 solid mixed,3,AC-6 first,3.590,61.723,41988,0.402
+graph hour 120 solid mixed,3,AC-6 last,3.377,59.505,41988,0.402
+graph hour 120 solid mixed,3,AC-6 random,4.231,49.448,41988,0.402
+graph hour 120 solid mixed,3,AC-9,4.558,28.098,41988,0.402
+graph hour 120 solid random,1,AC-3,2.199,592.589,41987,0.471
+graph hour 120 solid random,1,AC-6 first,3.667,16.783,41987,0.471
+graph hour 120 solid random,1,AC-6 last,3.309,15.801,41987,0.471
+graph hour 120 solid random,1,AC-6 random,4.175,28.107,41987,0.471
+graph hour 120 solid random,1,AC-9,4.275,23.753,41987,0.471
+graph hour 120 solid random,2,AC-3,2.026,599.421,41983,0.013
+graph hour 120 solid random,2,AC-6 first,3.574,27.673,41983,0.013
+graph hour 120 solid random,2,AC-6 last,3.329,27.084,41983,0.013
+graph hour 120 solid random,2,AC-6 random,4.188,51.243,41983,0.013
+graph hour 120 solid random,2,AC-9,4.570,47.298,41983,0.013
+graph hour 120 solid random,3,AC-3,2.150,549.062,41988,0.402
+graph hour 120 solid random,3,AC-6 first,3.480,18.580,41988,0.402
+graph hour 120 solid random,3,AC-6 last,3.486,18.139,41988,0.402
+graph hour 120 solid random,3,AC-6 random,4.280,35.408,41988,0.402
+graph hour 120 solid random,3,AC-9,4.299,26.776,41988,0.402
+graph hour 1200 gaps back,1,AC-3,2.145,696.876,47959,0.827
+graph hour 1200 gaps back,1,AC-6 first,3.935,3.040,47959,0.827
+graph hour 1200 gaps back,1,AC-6 last,3.497,3.976,47959,0.827
+graph hour 1200 gaps back,1,AC-6 random,5.414,8.380,47959,0.827
+graph hour 1200 gaps back,1,AC-9,4.528,2.605,47959,0.827
+graph hour 1200 gaps back,2,AC-3,2.699,729.869,47992,0.831
+graph hour 1200 gaps back,2,AC-6 first,4.005,3.059,47992,0.831
+graph hour 1200 gaps back,2,AC-6 last,3.828,5.095,47992,0.831
+graph hour 1200 gaps back,2,AC-6 random,5.309,9.175,47992,0.831
+graph hour 1200 gaps back,2,AC-9,4.479,2.885,47992,0.831
+graph hour 1200 gaps back,3,AC-3,2.354,612.975,48025,0.830
+graph hour 1200 gaps back,3,AC-6 first,3.759,2.739,48025,0.830
+graph hour 1200 gaps back,3,AC-6 last,3.438,4.544,48025,0.830
+graph hour 1200 gaps back,3,AC-6 random,5.184,6.948,48025,0.830
+graph hour 1200 gaps back,3,AC-9,4.201,2.669,48025,0.830
+graph hour 1200 gaps front,1,AC-3,2.134,699.768,47959,0.827
+graph hour 1200 gaps front,1,AC-6 first,4.299,6.418,47959,0.827
+graph hour 1200 gaps front,1,AC-6 last,3.593,1.671,47959,0.827
+graph hour 1200 gaps front,1,AC-6 random,5.322,8.754,47959,0.827
+graph hour 1200 gaps front,1,AC-9,4.568,1.710,47959,0.827
+graph hour 1200 gaps front,2,AC-3,2.791,737.668,47992,0.831
+graph hour 1200 gaps front,2,AC-6 first,4.038,6.778,47992,0.831
+graph hour 1200 gaps front,2,AC-6 last,3.774,2.024,47992,0.831
+graph hour 1200 gaps front,2,AC-6 random,5.470,10.617,47992,0.831
+graph hour 1200 gaps front,2,AC-9,4.643,2.035,47992,0.831
+graph hour 1200 gaps front,3,AC-3,2.151,619.512,48025,0.830
+graph hour 1200 gaps front,3,AC-6 first,3.671,5.632,48025,0.830
+graph hour 1200 gaps front,3,AC-6 last,3.515,1.658,48025,0.830
+graph hour 1200 gaps front,3,AC-6 random,5.461,8.267,48025,0.830
+graph hour 1200 gaps front,3,AC-9,4.291,1.839,48025,0.830
+graph hour 1200 gaps mixed,1,AC-3,2.374,697.171,47959,0.827
+graph hour 1200 gaps mixed,1,AC-6 first,3.834,4.334,47959,0.827
+graph hour 1200 gaps mixed,1,AC-6 last,3.431,2.580,47959,0.827
+graph hour 1200 gaps mixed,1,AC-6 random,5.174,7.358,47959,0.827
+graph hour 1200 gaps mixed,1,AC-9,4.069,1.891,47959,0.827
+graph hour 1200 gaps mixed,2,AC-3,2.815,726.864,47992,0.831
+graph hour 1200 gaps mixed,2,AC-6 first,3.563,4.122,47992,0.831
+graph hour 1200 gaps mixed,2,AC-6 last,3.370,3.011,47992,0.831
+graph hour 1200 gaps mixed,2,AC-6 random,4.774,7.053,47992,0.831
+graph hour 1200 gaps mixed,2,AC-9,3.845,1.680,47992,0.831
+graph hour 1200 gaps mixed,3,AC-3,3.294,606.672,48025,0.830
+graph hour 1200 gaps mixed,3,AC-6 first,3.582,3.970,48025,0.830
+graph hour 1200 gaps mixed,3,AC-6 last,3.276,2.665,48025,0.830
+graph hour 1200 gaps mixed,3,AC-6 random,5.026,6.570,48025,0.830
+graph hour 1200 gaps mixed,3,AC-9,3.864,1.588,48025,0.830
+graph hour 1200 gaps random,1,AC-3,4.739,746.515,47959,0.827
+graph hour 1200 gaps random,1,AC-6 first,3.448,4.269,47959,0.827
+graph hour 1200 gaps random,1,AC-6 last,3.471,2.976,47959,0.827
+graph hour 1200 gaps random,1,AC-6 random,5.135,9.018,47959,0.827
+graph hour 1200 gaps random,1,AC-9,4.537,2.249,47959,0.827
+graph hour 1200 gaps random,2,AC-3,2.704,734.177,47992,0.831
+graph hour 1200 gaps random,2,AC-6 first,3.556,4.534,47992,0.831
+graph hour 1200 gaps random,2,AC-6 last,3.297,2.925,47992,0.831
+graph hour 1200 gaps random,2,AC-6 random,4.859,9.753,47992,0.831
+graph hour 1200 gaps random,2,AC-9,3.879,2.245,47992,0.831
+graph hour 1200 gaps random,3,AC-3,3.079,642.616,48025,0.830
+graph hour 1200 gaps random,3,AC-6 first,3.510,3.764,48025,0.830
+graph hour 1200 gaps random,3,AC-6 last,3.275,2.606,48025,0.830
+graph hour 1200 gaps random,3,AC-6 random,5.226,7.555,48025,0.830
+graph hour 1200 gaps random,3,AC-9,3.901,2.158,48025,0.830
+graph hour 1200 solid back,1,AC-3,4.293,756.182,41987,0.808
+graph hour 1200 solid back,1,AC-6 first,4.274,2.907,41987,0.808
+graph hour 1200 solid back,1,AC-6 last,3.467,180.326,41987,0.808
+graph hour 1200 solid back,1,AC-6 random,5.099,8.900,41987,0.808
+graph hour 1200 solid back,1,AC-9,4.558,4.172,41987,0.808
+graph hour 1200 solid back,2,AC-3,2.656,783.734,41983,0.821
+graph hour 1200 solid back,2,AC-6 first,3.821,2.589,41983,0.821
+graph hour 1200 solid back,2,AC-6 last,3.734,149.501,41983,0.821
+graph hour 1200 solid back,2,AC-6 random,5.019,7.556,41983,0.821
+graph hour 1200 solid back,2,AC-9,3.977,4.083,41983,0.821
+graph hour 1200 solid back,3,AC-3,2.170,710.036,41988,0.805
+graph hour 1200 solid back,3,AC-6 first,4.207,3.470,41988,0.805
+graph hour 1200 solid back,3,AC-6 last,3.802,155.931,41988,0.805
+graph hour 1200 solid back,3,AC-6 random,5.384,10.258,41988,0.805
+graph hour 1200 solid back,3,AC-9,4.430,4.842,41988,0.805
+graph hour 1200 solid front,1,AC-3,4.231,790.921,41987,0.808
+graph hour 1200 solid front,1,AC-6 first,3.651,267.224,41987,0.808
+graph hour 1200 solid front,1,AC-6 last,3.277,1.007,41987,0.808
+graph hour 1200 solid front,1,AC-6 random,5.226,33.023,41987,0.808
+graph hour 1200 solid front,1,AC-9,4.224,4.869,41987,0.808
+graph hour 1200 solid front,2,AC-3,2.783,812.695,41983,0.821
+graph hour 1200 solid front,2,AC-6 first,3.835,260.514,41983,0.821
+graph hour 1200 solid front,2,AC-6 last,3.422,0.984,41983,0.821
+graph hour 1200 solid front,2,AC-6 random,5.077,35.889,41983,0.821
+graph hour 1200 solid front,2,AC-9,4.227,5.979,41983,0.821
+graph hour 1200 solid front,3,AC-3,2.421,706.977,41988,0.805
+graph hour 1200 solid front,3,AC-6 first,4.544,334.409,41988,0.805
+graph hour 1200 solid front,3,AC-6 last,3.640,1.247,41988,0.805
+graph hour 1200 solid front,3,AC-6 random,6.222,54.263,41988,0.805
+graph hour 1200 solid front,3,AC-9,4.929,8.923,41988,0.805
+graph hour 1200 solid mixed,1,AC-3,4.670,772.990,41987,0.808
+graph hour 1200 solid mixed,1,AC-6 first,4.333,135.360,41987,0.808
+graph hour 1200 solid mixed,1,AC-6 last,3.515,84.858,41987,0.808
+graph hour 1200 solid mixed,1,AC-6 random,5.050,22.134,41987,0.808
+graph hour 1200 solid mixed,1,AC-9,4.002,4.222,41987,0.808
+graph hour 1200 solid mixed,2,AC-3,3.173,770.876,41983,0.821
+graph hour 1200 solid mixed,2,AC-6 first,3.545,130.937,41983,0.821
+graph hour 1200 solid mixed,2,AC-6 last,3.402,74.774,41983,0.821
+graph hour 1200 solid mixed,2,AC-6 random,4.814,22.311,41983,0.821
+graph hour 1200 solid mixed,2,AC-9,3.801,4.733,41983,0.821
+graph hour 1200 solid mixed,3,AC-3,2.390,723.399,41988,0.805
+graph hour 1200 solid mixed,3,AC-6 first,3.781,146.076,41988,0.805
+graph hour 1200 solid mixed,3,AC-6 last,3.322,85.137,41988,0.805
+graph hour 1200 solid mixed,3,AC-6 random,5.224,26.015,41988,0.805
+graph hour 1200 solid mixed,3,AC-9,8.406,7.813,41988,0.805
+graph hour 1200 solid random,1,AC-3,6.079,633.168,41987,0.808
+graph hour 1200 solid random,1,AC-6 first,4.017,5.747,41987,0.808
+graph hour 1200 solid random,1,AC-6 last,3.997,3.977,41987,0.808
+graph hour 1200 solid random,1,AC-6 random,5.142,11.873,41987,0.808
+graph hour 1200 solid random,1,AC-9,4.405,4.436,41987,0.808
+graph hour 1200 solid random,2,AC-3,2.962,653.242,41983,0.821
+graph hour 1200 solid random,2,AC-6 first,3.817,5.663,41983,0.821
+graph hour 1200 solid random,2,AC-6 last,3.371,2.932,41983,0.821
+graph hour 1200 solid random,2,AC-6 random,5.089,13.967,41983,0.821
+graph hour 1200 solid random,2,AC-9,4.255,4.635,41983,0.821
+graph hour 1200 solid random,3,AC-3,2.684,543.170,41988,0.805
+graph hour 1200 solid random,3,AC-6 first,3.580,6.122,41988,0.805
+graph hour 1200 solid random,3,AC-6 last,3.422,2.852,41988,0.805
+graph hour 1200 solid random,3,AC-6 random,5.146,13.327,41988,0.805
+graph hour 1200 solid random,3,AC-9,4.052,5.039,41988,0.805
+graph minute 120 gaps back,1,AC-3,7.869,1339.639,47945,0.840
+graph minute 120 gaps back,1,AC-6 first,6.226,8.150,47945,0.840
+graph minute 120 gaps back,1,AC-6 last,5.261,14.574,47945,0.840
+graph minute 120 gaps back,1,AC-6 random,5.787,11.429,47945,0.840
+graph minute 120 gaps back,1,AC-9,6.584,9.312,47945,0.840
+graph minute 120 gaps back,2,AC-3,9.764,1523.044,48000,0.840
+graph minute 120 gaps back,2,AC-6 first,5.428,8.568,48000,0.840
+graph minute 120 gaps back,2,AC-6 last,4.824,14.554,48000,0.840
+graph minute 120 gaps back,2,AC-6 random,5.096,11.931,48000,0.840
+graph minute 120 gaps back,2,AC-9,5.623,9.981,48000,0.840
+graph minute 120 gaps back,3,AC-3,6.849,1240.968,47888,0.840
+graph minute 120 gaps back,3,AC-6 first,4.485,8.194,47888,0.840
+graph minute 120 gaps back,3,AC-6 last,4.895,14.644,47888,0.840
+graph minute 120 gaps back,3,AC-6 random,5.412,11.443,47888,0.840
+graph minute 120 gaps back,3,AC-9,6.329,10.600,47888,0.840
+graph minute 120 gaps front,1,AC-3,8.053,1180.598,47945,0.840
+graph minute 120 gaps front,1,AC-6 first,4.188,9.927,47945,0.840
+graph minute 120 gaps front,1,AC-6 last,4.166,4.702,47945,0.840
+graph minute 120 gaps front,1,AC-6 random,4.502,9.826,47945,0.840
+graph minute 120 gaps front,1,AC-9,4.847,6.615,47945,0.840
+graph minute 120 gaps front,2,AC-3,8.894,1762.149,48000,0.840
+graph minute 120 gaps front,2,AC-6 first,5.825,13.067,48000,0.840
+graph minute 120 gaps front,2,AC-6 last,12.103,9.906,48000,0.840
+graph minute 120 gaps front,2,AC-6 random,5.465,15.275,48000,0.840
+graph minute 120 gaps front,2,AC-9,6.174,12.203,48000,0.840
+graph minute 120 gaps front,3,AC-3,5.146,1653.088,47888,0.840
+graph minute 120 gaps front,3,AC-6 first,4.376,11.326,47888,0.840
+graph minute 120 gaps front,3,AC-6 last,4.332,5.664,47888,0.840
+graph minute 120 gaps front,3,AC-6 random,4.582,10.682,47888,0.840
+graph minute 120 gaps front,3,AC-9,5.347,7.837,47888,0.840
+graph minute 120 gaps mixed,1,AC-3,7.410,1446.315,47945,0.840
+graph minute 120 gaps mixed,1,AC-6 first,10.039,15.771,47945,0.840
+graph minute 120 gaps mixed,1,AC-6 last,7.121,9.311,47945,0.840
+graph minute 120 gaps mixed,1,AC-6 random,10.061,17.031,47945,0.840
+graph minute 120 gaps mixed,1,AC-9,10.840,10.868,47945,0.840
+graph minute 120 gaps mixed,2,AC-3,7.879,1347.462,48000,0.840
+graph minute 120 gaps mixed,2,AC-6 first,4.769,9.971,48000,0.840
+graph minute 120 gaps mixed,2,AC-6 last,4.820,9.761,48000,0.840
+graph minute 120 gaps mixed,2,AC-6 random,5.164,12.582,48000,0.840
+graph minute 120 gaps mixed,2,AC-9,6.487,9.556,48000,0.840
+graph minute 120 gaps mixed,3,AC-3,12.159,1465.367,47888,0.840
+graph minute 120 gaps mixed,3,AC-6 first,6.586,13.372,47888,0.840
+graph minute 120 gaps mixed,3,AC-6 last,5.196,11.309,47888,0.840
+graph minute 120 gaps mixed,3,AC-6 random,6.269,13.801,47888,0.840
+graph minute 120 gaps mixed,3,AC-9,6.120,10.328,47888,0.840
+graph minute 120 gaps random,1,AC-3,25.078,1497.535,47945,0.840
+graph minute 120 gaps random,1,AC-6 first,8.488,28.370,47945,0.840
+graph minute 120 gaps random,1,AC-6 last,6.022,22.805,47945,0.840
+graph minute 120 gaps random,1,AC-6 random,5.845,26.989,47945,0.840
+graph minute 120 gaps random,1,AC-9,10.043,20.009,47945,0.840
+graph minute 120 gaps random,2,AC-3,9.379,1315.458,48000,0.840
+graph minute 120 gaps random,2,AC-6 first,4.733,11.706,48000,0.840
+graph minute 120 gaps random,2,AC-6 last,4.279,11.380,48000,0.840
+graph minute 120 gaps random,2,AC-6 random,5.007,14.307,48000,0.840
+graph minute 120 gaps random,2,AC-9,5.460,10.906,48000,0.840
+graph minute 120 gaps random,3,AC-3,4.087,1568.004,47888,0.840
+graph minute 120 gaps random,3,AC-6 first,4.376,9.623,47888,0.840
+graph minute 120 gaps random,3,AC-6 last,4.409,9.162,47888,0.840
+graph minute 120 gaps random,3,AC-6 random,4.736,11.987,47888,0.840
+graph minute 120 gaps random,3,AC-9,5.203,9.342,47888,0.840
+graph minute 120 solid back,1,AC-3,11.531,2405.450,41986,0.384
+graph minute 120 solid back,1,AC-6 first,5.420,37.955,41986,0.384
+graph minute 120 solid back,1,AC-6 last,4.431,143.992,41986,0.384
+graph minute 120 solid back,1,AC-6 random,4.649,51.286,41986,0.384
+graph minute 120 solid back,1,AC-9,5.145,65.523,41986,0.384
+graph minute 120 solid back,2,AC-3,5.307,2115.027,41981,0.574
+graph minute 120 solid back,2,AC-6 first,11.712,38.632,41981,0.574
+graph minute 120 solid back,2,AC-6 last,5.023,147.420,41981,0.574
+graph minute 120 solid back,2,AC-6 random,5.225,45.941,41981,0.574
+graph minute 120 solid back,2,AC-9,5.442,51.278,41981,0.574
+graph minute 120 solid back,3,AC-3,9.108,2209.068,41992,0.561
+graph minute 120 solid back,3,AC-6 first,4.836,36.577,41992,0.561
+graph minute 120 solid back,3,AC-6 last,4.535,164.595,41992,0.561
+graph minute 120 solid back,3,AC-6 random,5.069,58.624,41992,0.561
+graph minute 120 solid back,3,AC-9,5.409,64.302,41992,0.561
+graph minute 120 solid front,1,AC-3,9.841,3093.652,41986,0.384
+graph minute 120 solid front,1,AC-6 first,4.441,193.446,41986,0.384
+graph minute 120 solid front,1,AC-6 last,4.373,29.376,41986,0.384
+graph minute 120 solid front,1,AC-6 random,4.705,151.158,41986,0.384
+graph minute 120 solid front,1,AC-9,6.169,142.407,41986,0.384
+graph minute 120 solid front,2,AC-3,8.162,3154.428,41981,0.574
+graph minute 120 solid front,2,AC-6 first,4.513,187.999,41981,0.574
+graph minute 120 solid front,2,AC-6 last,4.323,17.493,41981,0.574
+graph minute 120 solid front,2,AC-6 random,4.645,121.850,41981,0.574
+graph minute 120 solid front,2,AC-9,5.272,101.860,41981,0.574
+graph minute 120 solid front,3,AC-3,4.111,3424.866,41992,0.561
+graph minute 120 solid front,3,AC-6 first,4.472,257.359,41992,0.561
+graph minute 120 solid front,3,AC-6 last,4.703,24.100,41992,0.561
+graph minute 120 solid front,3,AC-6 random,4.928,173.963,41992,0.561
+graph minute 120 solid front,3,AC-9,6.611,120.929,41992,0.561
+graph minute 120 solid mixed,1,AC-3,17.631,2579.929,41986,0.384
+graph minute 120 solid mixed,1,AC-6 first,4.932,97.026,41986,0.384
+graph minute 120 solid mixed,1,AC-6 last,4.737,93.985,41986,0.384
+graph minute 120 solid mixed,1,AC-6 random,5.149,111.805,41986,0.384
+graph minute 120 solid mixed,1,AC-9,5.479,89.355,41986,0.384
+graph minute 120 solid mixed,2,AC-3,11.964,2589.887,41981,0.574
+graph minute 120 solid mixed,2,AC-6 first,4.357,111.498,41981,0.574
+graph minute 120 solid mixed,2,AC-6 last,4.365,66.931,41981,0.574
+graph minute 120 solid mixed,2,AC-6 random,4.796,82.204,41981,0.574
+graph minute 120 solid mixed,2,AC-9,5.276,62.985,41981,0.574
+graph minute 120 solid mixed,3,AC-3,2.926,2900.939,41992,0.561
+graph minute 120 solid mixed,3,AC-6 first,4.228,94.233,41992,0.561
+graph minute 120 solid mixed,3,AC-6 last,4.486,57.416,41992,0.561
+graph minute 120 solid mixed,3,AC-6 random,4.714,86.083,41992,0.561
+graph minute 120 solid mixed,3,AC-9,5.158,92.888,41992,0.561
+graph minute 120 solid random,1,AC-3,6.116,1155.428,41986,0.384
+graph minute 120 solid random,1,AC-6 first,4.816,47.911,41986,0.384
+graph minute 120 solid random,1,AC-6 last,4.500,41.447,41986,0.384
+graph minute 120 solid random,1,AC-6 random,4.677,68.178,41986,0.384
+graph minute 120 solid random,1,AC-9,6.569,76.308,41986,0.384
+graph minute 120 solid random,2,AC-3,12.419,1183.551,41981,0.574
+graph minute 120 solid random,2,AC-6 first,5.313,43.616,41981,0.574
+graph minute 120 solid random,2,AC-6 last,4.737,27.214,41981,0.574
+graph minute 120 solid random,2,AC-6 random,5.097,58.799,41981,0.574
+graph minute 120 solid random,2,AC-9,5.263,65.161,41981,0.574
+graph minute 120 solid random,3,AC-3,7.962,1313.912,41992,0.561
+graph minute 120 solid random,3,AC-6 first,4.579,48.526,41992,0.561
+graph minute 120 solid random,3,AC-6 last,4.546,32.818,41992,0.561
+graph minute 120 solid random,3,AC-6 random,4.919,66.270,41992,0.561
+graph minute 120 solid random,3,AC-9,5.255,70.171,41992,0.561
+graph minute 1200 gaps back,1,AC-3,25.932,1024.742,47945,0.840
+graph minute 1200 gaps back,1,AC-6 first,12.877,10.143,47945,0.840
+graph minute 1200 gaps back,1,AC-6 last,13.066,12.856,47945,0.840
+graph minute 1200 gaps back,1,AC-6 random,14.277,14.032,47945,0.840
+graph minute 1200 gaps back,1,AC-9,14.923,7.581,47945,0.840
+graph minute 1200 gaps back,2,AC-3,13.981,1343.819,48000,0.840
+graph minute 1200 gaps back,2,AC-6 first,12.846,9.869,48000,0.840
+graph minute 1200 gaps back,2,AC-6 last,13.118,11.325,48000,0.840
+graph minute 1200 gaps back,2,AC-6 random,14.410,15.063,48000,0.840
+graph minute 1200 gaps back,2,AC-9,15.218,7.370,48000,0.840
+graph minute 1200 gaps back,3,AC-3,4.956,1591.557,47888,0.840
+graph minute 1200 gaps back,3,AC-6 first,12.236,8.728,47888,0.840
+graph minute 1200 gaps back,3,AC-6 last,13.093,12.250,47888,0.840
+graph minute 1200 gaps back,3,AC-6 random,14.339,15.008,47888,0.840
+graph minute 1200 gaps back,3,AC-9,14.690,7.968,47888,0.840
+graph minute 1200 gaps front,1,AC-3,13.816,1677.056,47945,0.840
+graph minute 1200 gaps front,1,AC-6 first,12.962,15.706,47945,0.840
+graph minute 1200 gaps front,1,AC-6 last,13.085,5.178,47945,0.840
+graph minute 1200 gaps front,1,AC-6 random,14.537,14.514,47945,0.840
+graph minute 1200 gaps front,1,AC-9,14.825,8.115,47945,0.840
+graph minute 1200 gaps front,2,AC-3,14.459,1439.278,48000,0.840
+graph minute 1200 gaps front,2,AC-6 first,11.813,12.579,48000,0.840
+graph minute 1200 gaps front,2,AC-6 last,12.676,5.296,48000,0.840
+graph minute 1200 gaps front,2,AC-6 random,13.885,15.608,48000,0.840
+graph minute 1200 gaps front,2,AC-9,15.178,8.902,48000,0.840
+graph minute 1200 gaps front,3,AC-3,13.739,2819.012,47888,0.840
+graph minute 1200 gaps front,3,AC-6 first,12.291,21.500,47888,0.840
+graph minute 1200 gaps front,3,AC-6 last,12.668,4.644,47888,0.840
+graph minute 1200 gaps front,3,AC-6 random,15.134,15.542,47888,0.840
+graph minute 1200 gaps front,3,AC-9,14.391,8.187,47888,0.840
+graph minute 1200 gaps mixed,1,AC-3,29.225,1400.963,47945,0.840
+graph minute 1200 gaps mixed,1,AC-6 first,12.871,14.142,47945,0.840
+graph minute 1200 gaps mixed,1,AC-6 last,13.378,7.916,47945,0.840
+graph minute 1200 gaps mixed,1,AC-6 random,14.771,15.889,47945,0.840
+graph minute 1200 gaps mixed,1,AC-9,15.221,5.890,47945,0.840
+graph minute 1200 gaps mixed,2,AC-3,16.926,1736.708,48000,0.840
+graph minute 1200 gaps mixed,2,AC-6 first,12.574,12.291,48000,0.840
+graph minute 1200 gaps mixed,2,AC-6 last,12.755,8.289,48000,0.840
+graph minute 1200 gaps mixed,2,AC-6 random,14.384,14.971,48000,0.840
+graph minute 1200 gaps mixed,2,AC-9,14.688,6.875,48000,0.840
+graph minute 1200 gaps mixed,3,AC-3,18.937,2176.485,47888,0.840
+graph minute 1200 gaps mixed,3,AC-6 first,12.043,14.099,47888,0.840
+graph minute 1200 gaps mixed,3,AC-6 last,13.222,8.356,47888,0.840
+graph minute 1200 gaps mixed,3,AC-6 random,14.856,13.152,47888,0.840
+graph minute 1200 gaps mixed,3,AC-9,14.620,8.536,47888,0.840
+graph minute 1200 gaps random,1,AC-3,27.297,1467.643,47945,0.840
+graph minute 1200 gaps random,1,AC-6 first,13.286,16.725,47945,0.840
+graph minute 1200 gaps random,1,AC-6 last,13.371,10.648,47945,0.840
+graph minute 1200 gaps random,1,AC-6 random,14.499,23.393,47945,0.840
+graph minute 1200 gaps random,1,AC-9,15.514,11.518,47945,0.840
+graph minute 1200 gaps random,2,AC-3,8.636,1261.722,48000,0.840
+graph minute 1200 gaps random,2,AC-6 first,12.589,20.514,48000,0.840
+graph minute 1200 gaps random,2,AC-6 last,13.458,13.029,48000,0.840
+graph minute 1200 gaps random,2,AC-6 random,14.588,26.354,48000,0.840
+graph minute 1200 gaps random,2,AC-9,15.283,13.109,48000,0.840
+graph minute 1200 gaps random,3,AC-3,9.552,1600.622,47888,0.840
+graph minute 1200 gaps random,3,AC-6 first,12.210,14.166,47888,0.840
+graph minute 1200 gaps random,3,AC-6 last,12.883,10.281,47888,0.840
+graph minute 1200 gaps random,3,AC-6 random,14.213,22.871,47888,0.840
+graph minute 1200 gaps random,3,AC-9,14.670,11.632,47888,0.840
+graph minute 1200 solid back,1,AC-3,16.648,1585.625,41986,0.835
+graph minute 1200 solid back,1,AC-6 first,13.010,9.192,41986,0.835
+graph minute 1200 solid back,1,AC-6 last,13.659,189.655,41986,0.835
+graph minute 1200 solid back,1,AC-6 random,14.577,14.671,41986,0.835
+graph minute 1200 solid back,1,AC-9,15.356,10.992,41986,0.835
+graph minute 1200 solid back,2,AC-3,13.206,1330.436,41981,0.840
+graph minute 1200 solid back,2,AC-6 first,12.371,9.543,41981,0.840
+graph minute 1200 solid back,2,AC-6 last,13.395,160.926,41981,0.840
+graph minute 1200 solid back,2,AC-6 random,14.498,16.319,41981,0.840
+graph minute 1200 solid back,2,AC-9,15.117,12.549,41981,0.840
+graph minute 1200 solid back,3,AC-3,19.740,1994.944,41992,0.826
+graph minute 1200 solid back,3,AC-6 first,12.341,11.159,41992,0.826
+graph minute 1200 solid back,3,AC-6 last,12.904,218.906,41992,0.826
+graph minute 1200 solid back,3,AC-6 random,14.587,17.521,41992,0.826
+graph minute 1200 solid back,3,AC-9,14.812,14.611,41992,0.826
+graph minute 1200 solid front,1,AC-3,15.303,2467.049,41986,0.835
+graph minute 1200 solid front,1,AC-6 first,13.098,408.147,41986,0.835
+graph minute 1200 solid front,1,AC-6 last,12.970,1.969,41986,0.835
+graph minute 1200 solid front,1,AC-6 random,14.439,64.476,41986,0.835
+graph minute 1200 solid front,1,AC-9,14.833,21.995,41986,0.835
+graph minute 1200 solid front,2,AC-3,20.193,2860.079,41981,0.840
+graph minute 1200 solid front,2,AC-6 first,12.976,495.238,41981,0.840
+graph minute 1200 solid front,2,AC-6 last,13.027,1.384,41981,0.840
+graph minute 1200 solid front,2,AC-6 random,14.014,75.357,41981,0.840
+graph minute 1200 solid front,2,AC-9,14.748,28.574,41981,0.840
+graph minute 1200 solid front,3,AC-3,4.450,3140.198,41992,0.826
+graph minute 1200 solid front,3,AC-6 first,12.628,533.841,41992,0.826
+graph minute 1200 solid front,3,AC-6 last,13.118,1.864,41992,0.826
+graph minute 1200 solid front,3,AC-6 random,14.487,86.191,41992,0.826
+graph minute 1200 solid front,3,AC-9,15.283,40.443,41992,0.826
+graph minute 1200 solid mixed,1,AC-3,21.749,1971.137,41986,0.835
+graph minute 1200 solid mixed,1,AC-6 first,16.764,186.786,41986,0.835
+graph minute 1200 solid mixed,1,AC-6 last,13.450,101.742,41986,0.835
+graph minute 1200 solid mixed,1,AC-6 random,14.787,41.015,41986,0.835
+graph minute 1200 solid mixed,1,AC-9,15.006,17.925,41986,0.835
+graph minute 1200 solid mixed,2,AC-3,24.699,2048.854,41981,0.840
+graph minute 1200 solid mixed,2,AC-6 first,12.680,243.297,41981,0.840
+graph minute 1200 solid mixed,2,AC-6 last,13.383,88.771,41981,0.840
+graph minute 1200 solid mixed,2,AC-6 random,14.366,48.429,41981,0.840
+graph minute 1200 solid mixed,2,AC-9,15.196,27.303,41981,0.840
+graph minute 1200 solid mixed,3,AC-3,4.643,2256.485,41992,0.826
+graph minute 1200 solid mixed,3,AC-6 first,12.677,200.231,41992,0.826
+graph minute 1200 solid mixed,3,AC-6 last,12.877,89.845,41992,0.826
+graph minute 1200 solid mixed,3,AC-6 random,14.361,49.521,41992,0.826
+graph minute 1200 solid mixed,3,AC-9,14.923,25.267,41992,0.826
+graph minute 1200 solid random,1,AC-3,28.229,1266.152,41986,0.835
+graph minute 1200 solid random,1,AC-6 first,13.320,14.539,41986,0.835
+graph minute 1200 solid random,1,AC-6 last,12.921,4.768,41986,0.835
+graph minute 1200 solid random,1,AC-6 random,14.122,18.918,41986,0.835
+graph minute 1200 solid random,1,AC-9,14.971,12.610,41986,0.835
+graph minute 1200 solid random,2,AC-3,10.791,1346.584,41981,0.840
+graph minute 1200 solid random,2,AC-6 first,12.572,21.322,41981,0.840
+graph minute 1200 solid random,2,AC-6 last,12.829,4.501,41981,0.840
+graph minute 1200 solid random,2,AC-6 random,13.954,30.537,41981,0.840
+graph minute 1200 solid random,2,AC-9,15.299,13.654,41981,0.840
+graph minute 1200 solid random,3,AC-3,4.501,1364.631,41992,0.826
+graph minute 1200 solid random,3,AC-6 first,12.160,22.327,41992,0.826
+graph minute 1200 solid random,3,AC-6 last,12.989,4.486,41992,0.826
+graph minute 1200 solid random,3,AC-6 random,14.163,32.247,41992,0.826
+graph minute 1200 solid random,3,AC-9,14.658,23.372,41992,0.826
+tree hour 120 gaps back,1,AC-3,2.337,346.297,47986,0.906
+tree hour 120 gaps back,1,AC-6 first,3.643,1.637,47986,0.906
+tree hour 120 gaps back,1,AC-6 last,3.623,3.827,47986,0.906
+tree hour 120 gaps back,1,AC-6 random,4.004,3.716,47986,0.906
+tree hour 120 gaps back,1,AC-9,4.949,2.947,47986,0.906
+tree hour 120 gaps back,2,AC-3,1.864,349.580,47996,0.905
+tree hour 120 gaps back,2,AC-6 first,3.450,1.611,47996,0.905
+tree hour 120 gaps back,2,AC-6 last,3.565,3.426,47996,0.905
+tree hour 120 gaps back,2,AC-6 random,3.944,3.681,47996,0.905
+tree hour 120 gaps back,2,AC-9,4.875,2.737,47996,0.905
+tree hour 120 gaps back,3,AC-3,1.828,346.100,48026,0.904
+tree hour 120 gaps back,3,AC-6 first,3.416,1.835,48026,0.904
+tree hour 120 gaps back,3,AC-6 last,3.507,3.084,48026,0.904
+tree hour 120 gaps back,3,AC-6 random,4.040,4.120,48026,0.904
+tree hour 120 gaps back,3,AC-9,4.733,2.922,48026,0.904
+tree hour 120 gaps front,1,AC-3,2.378,359.838,47986,0.906
+tree hour 120 gaps front,1,AC-6 first,3.559,3.564,47986,0.906
+tree hour 120 gaps front,1,AC-6 last,3.583,1.291,47986,0.906
+tree hour 120 gaps front,1,AC-6 random,3.962,3.511,47986,0.906
+tree hour 120 gaps front,1,AC-9,5.027,1.575,47986,0.906
+tree hour 120 gaps front,2,AC-3,1.820,361.208,47996,0.905
+tree hour 120 gaps front,2,AC-6 first,3.446,3.369,47996,0.905
+tree hour 120 gaps front,2,AC-6 last,3.506,1.413,47996,0.905
+tree hour 120 gaps front,2,AC-6 random,4.154,3.824,47996,0.905
+tree hour 120 gaps front,2,AC-9,5.030,1.740,47996,0.905
+tree hour 120 gaps front,3,AC-3,1.869,361.615,48026,0.904
+tree hour 120 gaps front,3,AC-6 first,3.561,3.672,48026,0.904
+tree hour 120 gaps front,3,AC-6 last,3.485,1.319,48026,0.904
+tree hour 120 gaps front,3,AC-6 random,4.164,3.887,48026,0.904
+tree hour 120 gaps front,3,AC-9,4.676,1.649,48026,0.904
+tree hour 120 gaps mixed,1,AC-3,2.463,352.674,47986,0.906
+tree hour 120 gaps mixed,1,AC-6 first,3.315,2.115,47986,0.906
+tree hour 120 gaps mixed,1,AC-6 last,3.575,2.436,47986,0.906
+tree hour 120 gaps mixed,1,AC-6 random,4.056,3.833,47986,0.906
+tree hour 120 gaps mixed,1,AC-9,5.104,2.057,47986,0.906
+tree hour 120 gaps mixed,2,AC-3,1.858,356.914,47996,0.905
+tree hour 120 gaps mixed,2,AC-6 first,3.486,2.585,47996,0.905
+tree hour 120 gaps mixed,2,AC-6 last,3.493,2.395,47996,0.905
+tree hour 120 gaps mixed,2,AC-6 random,4.043,3.754,47996,0.905
+tree hour 120 gaps mixed,2,AC-9,4.705,1.791,47996,0.905
+tree hour 120 gaps mixed,3,AC-3,2.002,355.689,48026,0.904
+tree hour 120 gaps mixed,3,AC-6 first,3.665,2.756,48026,0.904
+tree hour 120 gaps mixed,3,AC-6 last,3.394,2.156,48026,0.904
+tree hour 120 gaps mixed,3,AC-6 random,4.036,3.591,48026,0.904
+tree hour 120 gaps mixed,3,AC-9,4.901,1.953,48026,0.904
+tree hour 120 gaps random,1,AC-3,2.463,350.699,47986,0.906
+tree hour 120 gaps random,1,AC-6 first,3.596,3.229,47986,0.906
+tree hour 120 gaps random,1,AC-6 last,3.617,2.985,47986,0.906
+tree hour 120 gaps random,1,AC-6 random,4.069,4.543,47986,0.906
+tree hour 120 gaps random,1,AC-9,4.815,2.303,47986,0.906
+tree hour 120 gaps random,2,AC-3,1.914,353.759,47996,0.905
+tree hour 120 gaps random,2,AC-6 first,3.456,2.965,47996,0.905
+tree hour 120 gaps random,2,AC-6 last,3.513,3.349,47996,0.905
+tree hour 120 gaps random,2,AC-6 random,4.004,4.648,47996,0.905
+tree hour 120 gaps random,2,AC-9,4.626,2.317,47996,0.905
+tree hour 120 gaps random,3,AC-3,1.928,353.179,48026,0.904
+tree hour 120 gaps random,3,AC-6 first,3.490,3.537,48026,0.904
+tree hour 120 gaps random,3,AC-6 last,3.505,2.649,48026,0.904
+tree hour 120 gaps random,3,AC-6 random,4.052,5.263,48026,0.904
+tree hour 120 gaps random,3,AC-9,5.199,2.188,48026,0.904
+tree hour 120 solid back,1,AC-3,2.407,794.622,41987,0.825
+tree hour 120 solid back,1,AC-6 first,3.957,5.820,41987,0.825
+tree hour 120 solid back,1,AC-6 last,3.500,79.703,41987,0.825
+tree hour 120 solid back,1,AC-6 random,4.069,14.076,41987,0.825
+tree hour 120 solid back,1,AC-9,4.858,11.374,41987,0.825
+tree hour 120 solid back,2,AC-3,1.925,813.916,41982,0.823
+tree hour 120 solid back,2,AC-6 first,3.497,5.684,41982,0.823
+tree hour 120 solid back,2,AC-6 last,3.555,74.489,41982,0.823
+tree hour 120 solid back,2,AC-6 random,4.108,13.603,41982,0.823
+tree hour 120 solid back,2,AC-9,4.798,11.734,41982,0.823
+tree hour 120 solid back,3,AC-3,1.840,792.025,41987,0.824
+tree hour 120 solid back,3,AC-6 first,3.566,4.960,41987,0.824
+tree hour 120 solid back,3,AC-6 last,3.568,78.304,41987,0.824
+tree hour 120 solid back,3,AC-6 random,4.034,13.754,41987,0.824
+tree hour 120 solid back,3,AC-9,4.744,11.524,41987,0.824
+tree hour 120 solid front,1,AC-3,2.616,828.463,41987,0.825
+tree hour 120 solid front,1,AC-6 first,3.534,74.003,41987,0.825
+tree hour 120 solid front,1,AC-6 last,3.525,3.782,41987,0.825
+tree hour 120 solid front,1,AC-6 random,4.234,39.930,41987,0.825
+tree hour 120 solid front,1,AC-9,4.908,13.768,41987,0.825
+tree hour 120 solid front,2,AC-3,2.221,839.671,41982,0.823
+tree hour 120 solid front,2,AC-6 first,3.572,78.294,41982,0.823
+tree hour 120 solid front,2,AC-6 last,3.566,3.665,41982,0.823
+tree hour 120 solid front,2,AC-6 random,3.923,41.740,41982,0.823
+tree hour 120 solid front,2,AC-9,4.639,13.822,41982,0.823
+tree hour 120 solid front,3,AC-3,1.920,835.182,41987,0.824
+tree hour 120 solid front,3,AC-6 first,3.461,77.975,41987,0.824
+tree hour 120 solid front,3,AC-6 last,3.594,3.611,41987,0.824
+tree hour 120 solid front,3,AC-6 random,4.140,41.545,41987,0.824
+tree hour 120 solid front,3,AC-9,5.000,14.470,41987,0.824
+tree hour 120 solid mixed,1,AC-3,2.324,820.301,41987,0.825
+tree hour 120 solid mixed,1,AC-6 first,3.626,35.906,41987,0.825
+tree hour 120 solid mixed,1,AC-6 last,3.536,39.917,41987,0.825
+tree hour 120 solid mixed,1,AC-6 random,4.055,26.556,41987,0.825
+tree hour 120 solid mixed,1,AC-9,5.066,12.721,41987,0.825
+tree hour 120 solid mixed,2,AC-3,2.015,829.567,41982,0.823
+tree hour 120 solid mixed,2,AC-6 first,3.618,44.188,41982,0.823
+tree hour 120 solid mixed,2,AC-6 last,3.494,43.854,41982,0.823
+tree hour 120 solid mixed,2,AC-6 random,4.063,29.385,41982,0.823
+tree hour 120 solid mixed,2,AC-9,4.776,12.528,41982,0.823
+tree hour 120 solid mixed,3,AC-3,1.852,800.733,41987,0.824
+tree hour 120 solid mixed,3,AC-6 first,3.543,42.654,41987,0.824
+tree hour 120 solid mixed,3,AC-6 last,3.424,38.376,41987,0.824
+tree hour 120 solid mixed,3,AC-6 random,4.038,28.160,41987,0.824
+tree hour 120 solid mixed,3,AC-9,4.773,13.678,41987,0.824
+tree hour 120 solid random,1,AC-3,2.282,335.053,41987,0.825
+tree hour 120 solid random,1,AC-6 first,3.617,9.022,41987,0.825
+tree hour 120 solid random,1,AC-6 last,3.595,8.024,41987,0.825
+tree hour 120 solid random,1,AC-6 random,4.412,15.461,41987,0.825
+tree hour 120 solid random,1,AC-9,5.151,13.531,41987,0.825
+tree hour 120 solid random,2,AC-3,1.973,335.942,41982,0.823
+tree hour 120 solid random,2,AC-6 first,3.682,7.666,41982,0.823
+tree hour 120 solid random,2,AC-6 last,3.521,7.008,41982,0.823
+tree hour 120 solid random,2,AC-6 random,4.168,14.291,41982,0.823
+tree hour 120 solid random,2,AC-9,4.843,11.506,41982,0.823
+tree hour 120 solid random,3,AC-3,1.882,335.426,41987,0.824
+tree hour 120 solid random,3,AC-6 first,3.671,9.971,41987,0.824
+tree hour 120 solid random,3,AC-6 last,3.699,8.150,41987,0.824
+tree hour 120 solid random,3,AC-6 random,4.487,16.736,41987,0.824
+tree hour 120 solid random,3,AC-9,5.003,12.534,41987,0.824
+tree hour 1200 gaps back,1,AC-3,4.242,388.107,47986,0.912
+tree hour 1200 gaps back,1,AC-6 first,3.681,1.439,47986,0.912
+tree hour 1200 gaps back,1,AC-6 last,3.693,2.695,47986,0.912
+tree hour 1200 gaps back,1,AC-6 random,4.521,4.524,47986,0.912
+tree hour 1200 gaps back,1,AC-9,4.689,1.521,47986,0.912
+tree hour 1200 gaps back,2,AC-3,3.584,389.881,47996,0.912
+tree hour 1200 gaps back,2,AC-6 first,3.686,1.524,47996,0.912
+tree hour 1200 gaps back,2,AC-6 last,3.744,2.831,47996,0.912
+tree hour 1200 gaps back,2,AC-6 random,4.783,5.354,47996,0.912
+tree hour 1200 gaps back,2,AC-9,4.631,2.039,47996,0.912
+tree hour 1200 gaps back,3,AC-3,2.271,390.182,48026,0.912
+tree hour 1200 gaps back,3,AC-6 first,3.631,1.544,48026,0.912
+tree hour 1200 gaps back,3,AC-6 last,3.707,3.036,48026,0.912
+tree hour 1200 gaps back,3,AC-6 random,4.775,5.180,48026,0.912
+tree hour 1200 gaps back,3,AC-9,4.668,1.731,48026,0.912
+tree hour 1200 gaps front,1,AC-3,3.852,399.711,47986,0.912
+tree hour 1200 gaps front,1,AC-6 first,3.622,2.702,47986,0.912
+tree hour 1200 gaps front,1,AC-6 last,3.639,0.952,47986,0.912
+tree hour 1200 gaps front,1,AC-6 random,4.548,4.618,47986,0.912
+tree hour 1200 gaps front,1,AC-9,4.715,1.232,47986,0.912
+tree hour 1200 gaps front,2,AC-3,3.571,388.657,47996,0.912
+tree hour 1200 gaps front,2,AC-6 first,3.526,3.643,47996,0.912
+tree hour 1200 gaps front,2,AC-6 last,3.443,0.865,47996,0.912
+tree hour 1200 gaps front,2,AC-6 random,4.661,4.362,47996,0.912
+tree hour 1200 gaps front,2,AC-9,4.531,1.183,47996,0.912
+tree hour 1200 gaps front,3,AC-3,2.808,393.773,48026,0.912
+tree hour 1200 gaps front,3,AC-6 first,3.516,3.561,48026,0.912
+tree hour 1200 gaps front,3,AC-6 last,3.574,0.845,48026,0.912
+tree hour 1200 gaps front,3,AC-6 random,4.575,4.359,48026,0.912
+tree hour 1200 gaps front,3,AC-9,4.515,1.162,48026,0.912
+tree hour 1200 gaps mixed,1,AC-3,3.334,387.440,47986,0.912
+tree hour 1200 gaps mixed,1,AC-6 first,4.059,2.084,47986,0.912
+tree hour 1200 gaps mixed,1,AC-6 last,3.865,2.197,47986,0.912
+tree hour 1200 gaps mixed,1,AC-6 random,4.528,4.597,47986,0.912
+tree hour 1200 gaps mixed,1,AC-9,4.724,1.431,47986,0.912
+tree hour 1200 gaps mixed,2,AC-3,3.042,394.127,47996,0.912
+tree hour 1200 gaps mixed,2,AC-6 first,3.711,2.870,47996,0.912
+tree hour 1200 gaps mixed,2,AC-6 last,3.665,1.956,47996,0.912
+tree hour 1200 gaps mixed,2,AC-6 random,4.820,5.420,47996,0.912
+tree hour 1200 gaps mixed,2,AC-9,4.664,1.439,47996,0.912
+tree hour 1200 gaps mixed,3,AC-3,2.424,392.327,48026,0.912
+tree hour 1200 gaps mixed,3,AC-6 first,3.726,3.004,48026,0.912
+tree hour 1200 gaps mixed,3,AC-6 last,3.556,2.139,48026,0.912
+tree hour 1200 gaps mixed,3,AC-6 random,4.541,4.617,48026,0.912
+tree hour 1200 gaps mixed,3,AC-9,4.672,1.372,48026,0.912
+tree hour 1200 gaps random,1,AC-3,3.381,395.050,47986,0.912
+tree hour 1200 gaps random,1,AC-6 first,3.465,2.253,47986,0.912
+tree hour 1200 gaps random,1,AC-6 last,3.645,2.061,47986,0.912
+tree hour 1200 gaps random,1,AC-6 random,4.516,4.849,47986,0.912
+tree hour 1200 gaps random,1,AC-9,4.782,1.719,47986,0.912
+tree hour 1200 gaps random,2,AC-3,3.087,393.404,47996,0.912
+tree hour 1200 gaps random,2,AC-6 first,3.570,2.660,47996,0.912
+tree hour 1200 gaps random,2,AC-6 last,3.611,1.970,47996,0.912
+tree hour 1200 gaps random,2,AC-6 random,4.756,6.450,47996,0.912
+tree hour 1200 gaps random,2,AC-9,4.815,1.927,47996,0.912
+tree hour 1200 gaps random,3,AC-3,2.605,391.738,48026,0.912
+tree hour 1200 gaps random,3,AC-6 first,3.552,2.686,48026,0.912
+tree hour 1200 gaps random,3,AC-6 last,3.609,1.907,48026,0.912
+tree hour 1200 gaps random,3,AC-6 random,4.578,5.530,48026,0.912
+tree hour 1200 gaps random,3,AC-9,4.647,1.686,48026,0.912
+tree hour 1200 solid back,1,AC-3,5.582,480.257,41987,0.909
+tree hour 1200 solid back,1,AC-6 first,3.426,1.269,41987,0.909
+tree hour 1200 solid back,1,AC-6 last,3.524,125.657,41987,0.909
+tree hour 1200 solid back,1,AC-6 random,4.324,4.516,41987,0.909
+tree hour 1200 solid back,1,AC-9,5.007,2.413,41987,0.909
+tree hour 1200 solid back,2,AC-3,4.063,429.774,41982,0.912
+tree hour 1200 solid back,2,AC-6 first,3.443,1.150,41982,0.912
+tree hour 1200 solid back,2,AC-6 last,3.616,103.072,41982,0.912
+tree hour 1200 solid back,2,AC-6 random,4.557,4.622,41982,0.912
+tree hour 1200 solid back,2,AC-9,4.487,2.674,41982,0.912
+tree hour 1200 solid back,3,AC-3,2.743,499.986,41987,0.910
+tree hour 1200 solid back,3,AC-6 first,3.726,1.712,41987,0.910
+tree hour 1200 solid back,3,AC-6 last,4.053,84.146,41987,0.910
+tree hour 1200 solid back,3,AC-6 random,5.157,6.029,41987,0.910
+tree hour 1200 solid back,3,AC-9,5.206,3.214,41987,0.910
+tree hour 1200 solid front,1,AC-3,4.026,478.207,41987,0.909
+tree hour 1200 solid front,1,AC-6 first,3.971,145.519,41987,0.909
+tree hour 1200 solid front,1,AC-6 last,3.626,0.931,41987,0.909
+tree hour 1200 solid front,1,AC-6 random,4.716,21.228,41987,0.909
+tree hour 1200 solid front,1,AC-9,5.091,3.247,41987,0.909
+tree hour 1200 solid front,2,AC-3,3.646,495.832,41982,0.912
+tree hour 1200 solid front,2,AC-6 first,3.938,177.109,41982,0.912
+tree hour 1200 solid front,2,AC-6 last,3.504,0.788,41982,0.912
+tree hour 1200 solid front,2,AC-6 random,4.942,28.470,41982,0.912
+tree hour 1200 solid front,2,AC-9,4.596,3.850,41982,0.912
+tree hour 1200 solid front,3,AC-3,2.717,508.918,41987,0.910
+tree hour 1200 solid front,3,AC-6 first,3.703,160.419,41987,0.910
+tree hour 1200 solid front,3,AC-6 last,3.546,0.795,41987,0.910
+tree hour 1200 solid front,3,AC-6 random,4.610,21.718,41987,0.910
+tree hour 1200 solid front,3,AC-9,4.630,3.319,41987,0.910
+tree hour 1200 solid mixed,1,AC-3,5.473,487.692,41987,0.909
+tree hour 1200 solid mixed,1,AC-6 first,3.554,64.876,41987,0.909
+tree hour 1200 solid mixed,1,AC-6 last,3.582,55.030,41987,0.909
+tree hour 1200 solid mixed,1,AC-6 random,4.463,11.172,41987,0.909
+tree hour 1200 solid mixed,1,AC-9,4.628,2.641,41987,0.909
+tree hour 1200 solid mixed,2,AC-3,6.895,478.893,41982,0.912
+tree hour 1200 solid mixed,2,AC-6 first,3.492,103.755,41982,0.912
+tree hour 1200 solid mixed,2,AC-6 last,3.551,77.902,41982,0.912
+tree hour 1200 solid mixed,2,AC-6 random,4.489,20.532,41982,0.912
+tree hour 1200 solid mixed,2,AC-9,4.516,3.352,41982,0.912
+tree hour 1200 solid mixed,3,AC-3,2.698,465.509,41987,0.910
+tree hour 1200 solid mixed,3,AC-6 first,3.491,75.839,41987,0.910
+tree hour 1200 solid mixed,3,AC-6 last,3.614,47.877,41987,0.910
+tree hour 1200 solid mixed,3,AC-6 random,4.877,13.934,41987,0.910
+tree hour 1200 solid mixed,3,AC-9,4.867,3.251,41987,0.910
+tree hour 1200 solid random,1,AC-3,5.217,355.896,41987,0.909
+tree hour 1200 solid random,1,AC-6 first,3.849,3.874,41987,0.909
+tree hour 1200 solid random,1,AC-6 last,3.672,2.325,41987,0.909
+tree hour 1200 solid random,1,AC-6 random,4.515,7.055,41987,0.909
+tree hour 1200 solid random,1,AC-9,4.565,2.786,41987,0.909
+tree hour 1200 solid random,2,AC-3,4.079,349.561,41982,0.912
+tree hour 1200 solid random,2,AC-6 first,4.016,3.934,41982,0.912
+tree hour 1200 solid random,2,AC-6 last,3.954,2.378,41982,0.912
+tree hour 1200 solid random,2,AC-6 random,4.680,10.325,41982,0.912
+tree hour 1200 solid random,2,AC-9,5.442,3.600,41982,0.912
+tree hour 1200 solid random,3,AC-3,2.437,343.681,41987,0.910
+tree hour 1200 solid random,3,AC-6 first,3.657,3.567,41987,0.910
+tree hour 1200 solid random,3,AC-6 last,3.560,1.837,41987,0.910
+tree hour 1200 solid random,3,AC-6 random,4.563,7.308,41987,0.910
+tree hour 1200 solid random,3,AC-9,4.753,3.043,41987,0.910
+tree minute 120 gaps back,1,AC-3,11.938,491.208,47928,0.920
+tree minute 120 gaps back,1,AC-6 first,5.253,3.795,47928,0.920
+tree minute 120 gaps back,1,AC-6 last,4.318,6.677,47928,0.920
+tree minute 120 gaps back,1,AC-6 random,4.731,5.277,47928,0.920
+tree minute 120 gaps back,1,AC-9,5.793,4.610,47928,0.920
+tree minute 120 gaps back,2,AC-3,7.980,586.943,48001,0.920
+tree minute 120 gaps back,2,AC-6 first,4.210,3.689,48001,0.920
+tree minute 120 gaps back,2,AC-6 last,4.699,6.316,48001,0.920
+tree minute 120 gaps back,2,AC-6 random,4.547,5.210,48001,0.920
+tree minute 120 gaps back,2,AC-9,5.417,4.750,48001,0.920
+tree minute 120 gaps back,3,AC-3,7.936,536.779,47858,0.920
+tree minute 120 gaps back,3,AC-6 first,4.424,3.599,47858,0.920
+tree minute 120 gaps back,3,AC-6 last,4.385,5.978,47858,0.920
+tree minute 120 gaps back,3,AC-6 random,4.724,5.021,47858,0.920
+tree minute 120 gaps back,3,AC-9,5.652,4.521,47858,0.920
+tree minute 120 gaps front,1,AC-3,9.499,647.781,47928,0.920
+tree minute 120 gaps front,1,AC-6 first,5.688,5.916,47928,0.920
+tree minute 120 gaps front,1,AC-6 last,4.457,3.086,47928,0.920
+tree minute 120 gaps front,1,AC-6 random,5.270,5.550,47928,0.920
+tree minute 120 gaps front,1,AC-9,6.012,4.675,47928,0.920
+tree minute 120 gaps front,2,AC-3,5.430,652.912,48001,0.920
+tree minute 120 gaps front,2,AC-6 first,4.417,6.289,48001,0.920
+tree minute 120 gaps front,2,AC-6 last,4.432,3.092,48001,0.920
+tree minute 120 gaps front,2,AC-6 random,5.138,6.291,48001,0.920
+tree minute 120 gaps front,2,AC-9,12.781,5.794,48001,0.920
+tree minute 120 gaps front,3,AC-3,7.726,652.175,47858,0.920
+tree minute 120 gaps front,3,AC-6 first,4.687,6.339,47858,0.920
+tree minute 120 gaps front,3,AC-6 last,4.754,3.337,47858,0.920
+tree minute 120 gaps front,3,AC-6 random,5.081,6.038,47858,0.920
+tree minute 120 gaps front,3,AC-9,5.966,4.476,47858,0.920
+tree minute 120 gaps mixed,1,AC-3,12.343,694.305,47928,0.920
+tree minute 120 gaps mixed,1,AC-6 first,4.587,4.962,47928,0.920
+tree minute 120 gaps mixed,1,AC-6 last,4.550,4.717,47928,0.920
+tree minute 120 gaps mixed,1,AC-6 random,4.826,5.693,47928,0.920
+tree minute 120 gaps mixed,1,AC-9,5.906,4.618,47928,0.920
+tree minute 120 gaps mixed,2,AC-3,8.383,610.656,48001,0.920
+tree minute 120 gaps mixed,2,AC-6 first,4.782,5.264,48001,0.920
+tree minute 120 gaps mixed,2,AC-6 last,4.553,4.886,48001,0.920
+tree minute 120 gaps mixed,2,AC-6 random,4.950,6.141,48001,0.920
+tree minute 120 gaps mixed,2,AC-9,5.518,4.330,48001,0.920
+tree minute 120 gaps mixed,3,AC-3,4.045,565.261,47858,0.920
+tree minute 120 gaps mixed,3,AC-6 first,4.918,5.415,47858,0.920
+tree minute 120 gaps mixed,3,AC-6 last,4.915,5.123,47858,0.920
+tree minute 120 gaps mixed,3,AC-6 random,5.063,6.188,47858,0.920
+tree minute 120 gaps mixed,3,AC-9,6.333,4.760,47858,0.920
+tree minute 120 gaps random,1,AC-3,12.738,630.065,47928,0.920
+tree minute 120 gaps random,1,AC-6 first,4.857,7.109,47928,0.920
+tree minute 120 gaps random,1,AC-6 last,4.985,7.100,47928,0.920
+tree minute 120 gaps random,1,AC-6 random,5.352,8.928,47928,0.920
+tree minute 120 gaps random,1,AC-9,10.497,10.114,47928,0.920
+tree minute 120 gaps random,2,AC-3,6.959,549.529,48001,0.920
+tree minute 120 gaps random,2,AC-6 first,4.664,5.024,48001,0.920
+tree minute 120 gaps random,2,AC-6 last,4.531,4.718,48001,0.920
+tree minute 120 gaps random,2,AC-6 random,5.047,8.196,48001,0.920
+tree minute 120 gaps random,2,AC-9,6.454,8.834,48001,0.920
+tree minute 120 gaps random,3,AC-3,5.315,589.879,47858,0.920
+tree minute 120 gaps random,3,AC-6 first,4.548,6.828,47858,0.920
+tree minute 120 gaps random,3,AC-6 last,5.254,7.332,47858,0.920
+tree minute 120 gaps random,3,AC-6 random,4.990,8.418,47858,0.920
+tree minute 120 gaps random,3,AC-9,5.876,7.078,47858,0.920
+tree minute 120 solid back,1,AC-3,4.666,1994.808,41986,0.879
+tree minute 120 solid back,1,AC-6 first,4.706,14.764,41986,0.879
+tree minute 120 solid back,1,AC-6 last,4.449,81.046,41986,0.879
+tree minute 120 solid back,1,AC-6 random,4.706,23.971,41986,0.879
+tree minute 120 solid back,1,AC-9,5.884,32.749,41986,0.879
+tree minute 120 solid back,2,AC-3,5.253,2039.570,41983,0.888
+tree minute 120 solid back,2,AC-6 first,4.475,15.537,41983,0.888
+tree minute 120 solid back,2,AC-6 last,4.475,62.582,41983,0.888
+tree minute 120 solid back,2,AC-6 random,4.736,26.669,41983,0.888
+tree minute 120 solid back,2,AC-9,6.028,34.793,41983,0.888
+tree minute 120 solid back,3,AC-3,10.486,2079.444,41988,0.885
+tree minute 120 solid back,3,AC-6 first,4.525,17.126,41988,0.885
+tree minute 120 solid back,3,AC-6 last,4.904,66.249,41988,0.885
+tree minute 120 solid back,3,AC-6 random,4.811,25.228,41988,0.885
+tree minute 120 solid back,3,AC-9,6.350,34.617,41988,0.885
+tree minute 120 solid front,1,AC-3,2.988,2647.337,41986,0.879
+tree minute 120 solid front,1,AC-6 first,5.099,154.198,41986,0.879
+tree minute 120 solid front,1,AC-6 last,4.964,15.581,41986,0.879
+tree minute 120 solid front,1,AC-6 random,5.567,130.525,41986,0.879
+tree minute 120 solid front,1,AC-9,5.851,72.433,41986,0.879
+tree minute 120 solid front,2,AC-3,3.568,2722.072,41983,0.888
+tree minute 120 solid front,2,AC-6 first,4.484,138.484,41983,0.888
+tree minute 120 solid front,2,AC-6 last,4.608,9.674,41983,0.888
+tree minute 120 solid front,2,AC-6 random,4.757,95.815,41983,0.888
+tree minute 120 solid front,2,AC-9,6.169,56.905,41983,0.888
+tree minute 120 solid front,3,AC-3,4.940,2651.093,41988,0.885
+tree minute 120 solid front,3,AC-6 first,4.687,132.016,41988,0.885
+tree minute 120 solid front,3,AC-6 last,4.540,9.429,41988,0.885
+tree minute 120 solid front,3,AC-6 random,4.999,91.502,41988,0.885
+tree minute 120 solid front,3,AC-9,5.810,65.586,41988,0.885
+tree minute 120 solid mixed,1,AC-3,4.104,2334.433,41986,0.879
+tree minute 120 solid mixed,1,AC-6 first,4.703,60.031,41986,0.879
+tree minute 120 solid mixed,1,AC-6 last,4.397,48.859,41986,0.879
+tree minute 120 solid mixed,1,AC-6 random,4.753,50.172,41986,0.879
+tree minute 120 solid mixed,1,AC-9,6.460,53.674,41986,0.879
+tree minute 120 solid mixed,2,AC-3,7.303,2337.062,41983,0.888
+tree minute 120 solid mixed,2,AC-6 first,4.919,61.100,41983,0.888
+tree minute 120 solid mixed,2,AC-6 last,4.279,34.176,41983,0.888
+tree minute 120 solid mixed,2,AC-6 random,4.816,52.935,41983,0.888
+tree minute 120 solid mixed,2,AC-9,5.777,42.226,41983,0.888
+tree minute 120 solid mixed,3,AC-3,3.760,2374.630,41988,0.885
+tree minute 120 solid mixed,3,AC-6 first,4.352,77.012,41988,0.885
+tree minute 120 solid mixed,3,AC-6 last,4.499,39.889,41988,0.885
+tree minute 120 solid mixed,3,AC-6 random,5.231,65.121,41988,0.885
+tree minute 120 solid mixed,3,AC-9,6.212,56.177,41988,0.885
+tree minute 120 solid random,1,AC-3,6.076,596.938,41986,0.879
+tree minute 120 solid random,1,AC-6 first,4.903,28.784,41986,0.879
+tree minute 120 solid random,1,AC-6 last,5.009,19.207,41986,0.879
+tree minute 120 solid random,1,AC-6 random,4.898,43.359,41986,0.879
+tree minute 120 solid random,1,AC-9,5.965,48.726,41986,0.879
+tree minute 120 solid random,2,AC-3,5.647,554.696,41983,0.888
+tree minute 120 solid random,2,AC-6 first,4.826,32.966,41983,0.888
+tree minute 120 solid random,2,AC-6 last,4.679,16.364,41983,0.888
+tree minute 120 solid random,2,AC-6 random,4.986,46.788,41983,0.888
+tree minute 120 solid random,2,AC-9,5.910,49.538,41983,0.888
+tree minute 120 solid random,3,AC-3,5.160,539.874,41988,0.885
+tree minute 120 solid random,3,AC-6 first,5.330,24.487,41988,0.885
+tree minute 120 solid random,3,AC-6 last,4.499,12.955,41988,0.885
+tree minute 120 solid random,3,AC-6 random,4.996,35.940,41988,0.885
+tree minute 120 solid random,3,AC-9,6.956,54.241,41988,0.885
+tree minute 1200 gaps back,1,AC-3,22.228,563.313,47928,0.920
+tree minute 1200 gaps back,1,AC-6 first,11.944,4.354,47928,0.920
+tree minute 1200 gaps back,1,AC-6 last,13.364,7.818,47928,0.920
+tree minute 1200 gaps back,1,AC-6 random,16.233,7.194,47928,0.920
+tree minute 1200 gaps back,1,AC-9,15.390,4.662,47928,0.920
+tree minute 1200 gaps back,2,AC-3,10.738,498.932,48001,0.920
+tree minute 1200 gaps back,2,AC-6 first,11.596,5.006,48001,0.920
+tree minute 1200 gaps back,2,AC-6 last,12.863,6.818,48001,0.920
+tree minute 1200 gaps back,2,AC-6 random,14.038,6.922,48001,0.920
+tree minute 1200 gaps back,2,AC-9,15.128,4.544,48001,0.920
+tree minute 1200 gaps back,3,AC-3,14.094,536.761,47858,0.920
+tree minute 1200 gaps back,3,AC-6 first,12.413,4.229,47858,0.920
+tree minute 1200 gaps back,3,AC-6 last,13.172,5.278,47858,0.920
+tree minute 1200 gaps back,3,AC-6 random,17.212,6.891,47858,0.920
+tree minute 1200 gaps back,3,AC-9,15.400,4.094,47858,0.920
+tree minute 1200 gaps front,1,AC-3,28.963,768.202,47928,0.920
+tree minute 1200 gaps front,1,AC-6 first,11.634,6.863,47928,0.920
+tree minute 1200 gaps front,1,AC-6 last,12.837,3.006,47928,0.920
+tree minute 1200 gaps front,1,AC-6 random,13.996,7.296,47928,0.920
+tree minute 1200 gaps front,1,AC-9,14.982,3.758,47928,0.920
+tree minute 1200 gaps front,2,AC-3,19.288,759.496,48001,0.920
+tree minute 1200 gaps front,2,AC-6 first,12.221,6.112,48001,0.920
+tree minute 1200 gaps front,2,AC-6 last,13.276,3.498,48001,0.920
+tree minute 1200 gaps front,2,AC-6 random,14.677,7.327,48001,0.920
+tree minute 1200 gaps front,2,AC-9,15.902,4.284,48001,0.920
+tree minute 1200 gaps front,3,AC-3,19.386,695.230,47858,0.920
+tree minute 1200 gaps front,3,AC-6 first,11.619,6.142,47858,0.920
+tree minute 1200 gaps front,3,AC-6 last,12.556,2.623,47858,0.920
+tree minute 1200 gaps front,3,AC-6 random,13.615,6.327,47858,0.920
+tree minute 1200 gaps front,3,AC-9,14.015,3.029,47858,0.920
+tree minute 1200 gaps mixed,1,AC-3,17.297,594.906,47928,0.920
+tree minute 1200 gaps mixed,1,AC-6 first,12.024,5.197,47928,0.920
+tree minute 1200 gaps mixed,1,AC-6 last,13.050,5.122,47928,0.920
+tree minute 1200 gaps mixed,1,AC-6 random,13.659,7.236,47928,0.920
+tree minute 1200 gaps mixed,1,AC-9,18.664,4.511,47928,0.920
+tree minute 1200 gaps mixed,2,AC-3,15.718,634.595,48001,0.920
+tree minute 1200 gaps mixed,2,AC-6 first,11.738,5.589,48001,0.920
+tree minute 1200 gaps mixed,2,AC-6 last,12.754,3.807,48001,0.920
+tree minute 1200 gaps mixed,2,AC-6 random,14.211,6.547,48001,0.920
+tree minute 1200 gaps mixed,2,AC-9,15.535,4.297,48001,0.920
+tree minute 1200 gaps mixed,3,AC-3,18.883,699.188,47858,0.920
+tree minute 1200 gaps mixed,3,AC-6 first,11.840,4.990,47858,0.920
+tree minute 1200 gaps mixed,3,AC-6 last,13.333,4.008,47858,0.920
+tree minute 1200 gaps mixed,3,AC-6 random,14.198,7.269,47858,0.920
+tree minute 1200 gaps mixed,3,AC-9,14.563,3.406,47858,0.920
+tree minute 1200 gaps random,1,AC-3,15.822,567.987,47928,0.920
+tree minute 1200 gaps random,1,AC-6 first,11.830,5.220,47928,0.920
+tree minute 1200 gaps random,1,AC-6 last,13.110,4.637,47928,0.920
+tree minute 1200 gaps random,1,AC-6 random,14.049,8.581,47928,0.920
+tree minute 1200 gaps random,1,AC-9,14.855,5.372,47928,0.920
+tree minute 1200 gaps random,2,AC-3,17.182,553.829,48001,0.920
+tree minute 1200 gaps random,2,AC-6 first,11.647,5.967,48001,0.920
+tree minute 1200 gaps random,2,AC-6 last,12.786,4.250,48001,0.920
+tree minute 1200 gaps random,2,AC-6 random,13.811,7.317,48001,0.920
+tree minute 1200 gaps random,2,AC-9,14.913,4.549,48001,0.920
+tree minute 1200 gaps random,3,AC-3,66.473,608.600,47858,0.920
+tree minute 1200 gaps random,3,AC-6 first,11.819,6.650,47858,0.920
+tree minute 1200 gaps random,3,AC-6 last,12.991,4.359,47858,0.920
+tree minute 1200 gaps random,3,AC-6 random,15.181,8.298,47858,0.920
+tree minute 1200 gaps random,3,AC-9,15.055,5.217,47858,0.920
+tree minute 1200 solid back,1,AC-3,18.999,1073.940,41986,0.921
+tree minute 1200 solid back,1,AC-6 first,12.159,6.227,41986,0.921
+tree minute 1200 solid back,1,AC-6 last,13.264,99.244,41986,0.921
+tree minute 1200 solid back,1,AC-6 random,14.217,10.392,41986,0.921
+tree minute 1200 solid back,1,AC-9,15.274,7.760,41986,0.921
+tree minute 1200 solid back,2,AC-3,4.731,999.650,41983,0.923
+tree minute 1200 solid back,2,AC-6 first,12.687,7.337,41983,0.923
+tree minute 1200 solid back,2,AC-6 last,13.423,75.212,41983,0.923
+tree minute 1200 solid back,2,AC-6 random,14.132,11.251,41983,0.923
+tree minute 1200 solid back,2,AC-9,15.070,9.679,41983,0.923
+tree minute 1200 solid back,3,AC-3,6.737,1191.882,41988,0.920
+tree minute 1200 solid back,3,AC-6 first,11.773,6.380,41988,0.920
+tree minute 1200 solid back,3,AC-6 last,13.024,94.214,41988,0.920
+tree minute 1200 solid back,3,AC-6 random,13.879,11.205,41988,0.920
+tree minute 1200 solid back,3,AC-9,15.208,9.270,41988,0.920
+tree minute 1200 solid front,1,AC-3,27.687,1247.947,41986,0.921
+tree minute 1200 solid front,1,AC-6 first,11.693,197.508,41986,0.921
+tree minute 1200 solid front,1,AC-6 last,13.079,1.025,41986,0.921
+tree minute 1200 solid front,1,AC-6 random,13.809,35.132,41986,0.921
+tree minute 1200 solid front,1,AC-9,16.165,12.072,41986,0.921
+tree minute 1200 solid front,2,AC-3,22.696,1677.715,41983,0.923
+tree minute 1200 solid front,2,AC-6 first,12.080,239.432,41983,0.923
+tree minute 1200 solid front,2,AC-6 last,13.465,1.285,41983,0.923
+tree minute 1200 solid front,2,AC-6 random,14.399,55.438,41983,0.923
+tree minute 1200 solid front,2,AC-9,15.484,26.067,41983,0.923
+tree minute 1200 solid front,3,AC-3,4.166,1679.617,41988,0.920
+tree minute 1200 solid front,3,AC-6 first,19.857,248.954,41988,0.920
+tree minute 1200 solid front,3,AC-6 last,13.084,1.002,41988,0.920
+tree minute 1200 solid front,3,AC-6 random,13.884,53.374,41988,0.920
+tree minute 1200 solid front,3,AC-9,14.650,19.908,41988,0.920
+tree minute 1200 solid mixed,1,AC-3,5.358,1232.456,41986,0.921
+tree minute 1200 solid mixed,1,AC-6 first,11.808,82.570,41986,0.921
+tree minute 1200 solid mixed,1,AC-6 last,12.852,53.592,41986,0.921
+tree minute 1200 solid mixed,1,AC-6 random,13.764,20.400,41986,0.921
+tree minute 1200 solid mixed,1,AC-9,15.311,9.872,41986,0.921
+tree minute 1200 solid mixed,2,AC-3,40.859,1293.212,41983,0.923
+tree minute 1200 solid mixed,2,AC-6 first,11.681,85.798,41983,0.923
+tree minute 1200 solid mixed,2,AC-6 last,12.977,40.948,41983,0.923
+tree minute 1200 solid mixed,2,AC-6 random,13.905,24.040,41983,0.923
+tree minute 1200 solid mixed,2,AC-9,14.703,12.090,41983,0.923
+tree minute 1200 solid mixed,3,AC-3,4.151,1245.243,41988,0.920
+tree minute 1200 solid mixed,3,AC-6 first,11.762,98.583,41988,0.920
+tree minute 1200 solid mixed,3,AC-6 last,12.930,45.733,41988,0.920
+tree minute 1200 solid mixed,3,AC-6 random,14.514,28.297,41988,0.920
+tree minute 1200 solid mixed,3,AC-9,14.469,13.969,41988,0.920
+tree minute 1200 solid random,1,AC-3,7.887,548.019,41986,0.921
+tree minute 1200 solid random,1,AC-6 first,12.181,10.119,41986,0.921
+tree minute 1200 solid random,1,AC-6 last,13.293,2.495,41986,0.921
+tree minute 1200 solid random,1,AC-6 random,14.472,14.616,41986,0.921
+tree minute 1200 solid random,1,AC-9,15.284,8.092,41986,0.921
+tree minute 1200 solid random,2,AC-3,5.545,566.565,41983,0.923
+tree minute 1200 solid random,2,AC-6 first,15.439,14.383,41983,0.923
+tree minute 1200 solid random,2,AC-6 last,14.755,2.279,41983,0.923
+tree minute 1200 solid random,2,AC-6 random,15.055,21.118,41983,0.923
+tree minute 1200 solid random,2,AC-9,17.461,15.529,41983,0.923
+tree minute 1200 solid random,3,AC-3,51.078,479.221,41988,0.920
+tree minute 1200 solid random,3,AC-6 first,11.575,9.799,41988,0.920
+tree minute 1200 solid random,3,AC-6 last,12.484,2.593,41988,0.920
+tree minute 1200 solid random,3,AC-6 random,13.726,16.554,41988,0.920
+tree minute 1200 solid random,3,AC-9,14.889,12.192,41988,0.920

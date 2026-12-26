@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "AC-9: arc consistency for constraints given as ranges"
+message: "If you use this, please cite it as below."
+type: software
+authors:
+  - family-names: Trieloff
+    given-names: Johan
+url: "https://johantrieloff.com/ac-9"
+license: MIT
